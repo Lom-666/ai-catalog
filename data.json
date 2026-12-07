@@ -600,191 +600,169 @@
     "error_count": 0
   },
   {
-    "name": "Zhipu AI: GLM-5.1",
+    "name": "Friendli: Gemma 4 31B IT",
     "cat": "chat",
-    "freeVerdict": "Популярная модель GLM-5.1 от создателя Zhipu AI. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Gemma 4 31B IT от создателя Friendli. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Zhipu AI+GLM-5.1+official+website",
-    "search": "Zhipu AI GLM-5.1 open source ai"
+    "url": "https://www.google.com/search?q=Friendli+Gemma 4 31B IT+official+website",
+    "search": "Friendli Gemma 4 31B IT open source ai"
   },
   {
-    "name": "Zhipu AI: GLM-5.2",
+    "name": "Friendli: GLM-5.3",
     "cat": "chat",
-    "freeVerdict": "Популярная модель GLM-5.2 от создателя Zhipu AI. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GLM-5.3 от создателя Friendli. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Zhipu AI+GLM-5.2+official+website",
-    "search": "Zhipu AI GLM-5.2 open source ai"
+    "url": "https://www.google.com/search?q=Friendli+GLM-5.3+official+website",
+    "search": "Friendli GLM-5.3 open source ai"
   },
   {
-    "name": "StepFun (Global): StepAudio 2.5 TTS",
-    "cat": "chat",
-    "freeVerdict": "Популярная модель StepAudio 2.5 TTS от создателя StepFun (Global). Актуальные технические спецификации из открытого реестра.",
+    "name": "LowRouter: Codestral 25.08",
+    "cat": "code",
+    "freeVerdict": "Популярная модель Codestral 25.08 от создателя LowRouter. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=StepFun (Global)+StepAudio 2.5 TTS+official+website",
-    "search": "StepFun (Global) StepAudio 2.5 TTS open source ai"
+    "url": "https://www.google.com/search?q=LowRouter+Codestral 25.08+official+website",
+    "search": "LowRouter Codestral 25.08 open source ai"
   },
   {
-    "name": "StepFun (Global): Step-1o Turbo Vision",
+    "name": "LowRouter: Mistral Medium 3.5",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Step-1o Turbo Vision от создателя StepFun (Global). Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Mistral Medium 3.5 от создателя LowRouter. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=StepFun (Global)+Step-1o Turbo Vision+official+website",
-    "search": "StepFun (Global) Step-1o Turbo Vision open source ai"
+    "url": "https://www.google.com/search?q=LowRouter+Mistral Medium 3.5+official+website",
+    "search": "LowRouter Mistral Medium 3.5 open source ai"
   },
   {
-    "name": "TheRouter: GPT-4o mini",
+    "name": "Inference APIs: Llama-3.3-70B-Instruct",
     "cat": "chat",
-    "freeVerdict": "Популярная модель GPT-4o mini от создателя TheRouter. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Llama-3.3-70B-Instruct от создателя Inference APIs. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=TheRouter+GPT-4o mini+official+website",
-    "search": "TheRouter GPT-4o mini open source ai"
+    "url": "https://www.google.com/search?q=Inference APIs+Llama-3.3-70B-Instruct+official+website",
+    "search": "Inference APIs Llama-3.3-70B-Instruct open source ai"
   },
   {
-    "name": "Aixy: GPT-6.1 Sol",
+    "name": "Inference APIs: GLM-5.3",
     "cat": "chat",
-    "freeVerdict": "Популярная модель GPT-6.1 Sol от создателя Aixy. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GLM-5.3 от создателя Inference APIs. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Aixy+GPT-6.1 Sol+official+website",
-    "search": "Aixy GPT-6.1 Sol open source ai"
+    "url": "https://www.google.com/search?q=Inference APIs+GLM-5.3+official+website",
+    "search": "Inference APIs GLM-5.3 open source ai"
   },
   {
-    "name": "Aixy: GPT-6 Astra",
+    "name": "OpenReason: DeepSeek V4 Flash 0731",
     "cat": "chat",
-    "freeVerdict": "Популярная модель GPT-6 Astra от создателя Aixy. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель DeepSeek V4 Flash 0731 от создателя OpenReason. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Aixy+GPT-6 Astra+official+website",
-    "search": "Aixy GPT-6 Astra open source ai"
+    "url": "https://www.google.com/search?q=OpenReason+DeepSeek V4 Flash 0731+official+website",
+    "search": "OpenReason DeepSeek V4 Flash 0731 open source ai"
   },
   {
-    "name": "Ambient: Ambient Large",
+    "name": "OpenReason: GPT OSS 120B",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Ambient Large от создателя Ambient. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GPT OSS 120B от создателя OpenReason. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Ambient+Ambient Large+official+website",
-    "search": "Ambient Ambient Large open source ai"
+    "url": "https://www.google.com/search?q=OpenReason+GPT OSS 120B+official+website",
+    "search": "OpenReason GPT OSS 120B open source ai"
   },
   {
-    "name": "Ambient: Ambient Small",
+    "name": "AMD Token Factory (China): DeepSeek V4.1 Flash",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Ambient Small от создателя Ambient. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель DeepSeek V4.1 Flash от создателя AMD Token Factory (China). Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Ambient+Ambient Small+official+website",
-    "search": "Ambient Ambient Small open source ai"
+    "url": "https://www.google.com/search?q=AMD Token Factory (China)+DeepSeek V4.1 Flash+official+website",
+    "search": "AMD Token Factory (China) DeepSeek V4.1 Flash open source ai"
   },
   {
-    "name": "Arcee: Trinity Large Thinking",
+    "name": "AMD Token Factory (China): Qwen3.8 Flash Next",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Trinity Large Thinking от создателя Arcee. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Qwen3.8 Flash Next от создателя AMD Token Factory (China). Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Arcee+Trinity Large Thinking+official+website",
-    "search": "Arcee Trinity Large Thinking open source ai"
+    "url": "https://www.google.com/search?q=AMD Token Factory (China)+Qwen3.8 Flash Next+official+website",
+    "search": "AMD Token Factory (China) Qwen3.8 Flash Next open source ai"
   },
   {
-    "name": "Arcee: DeepSeek V4 Pro",
+    "name": "Hetzner: Qwen3.8-27B",
     "cat": "chat",
-    "freeVerdict": "Популярная модель DeepSeek V4 Pro от создателя Arcee. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Qwen3.8-27B от создателя Hetzner. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Arcee+DeepSeek V4 Pro+official+website",
-    "search": "Arcee DeepSeek V4 Pro open source ai"
+    "url": "https://www.google.com/search?q=Hetzner+Qwen3.8-27B+official+website",
+    "search": "Hetzner Qwen3.8-27B open source ai"
   },
   {
-    "name": "Clarifai: MiniMax-M2.5 High Throughput",
+    "name": "Hetzner: GLM-5.3",
     "cat": "chat",
-    "freeVerdict": "Популярная модель MiniMax-M2.5 High Throughput от создателя Clarifai. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GLM-5.3 от создателя Hetzner. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Clarifai+MiniMax-M2.5 High Throughput+official+website",
-    "search": "Clarifai MiniMax-M2.5 High Throughput open source ai"
+    "url": "https://www.google.com/search?q=Hetzner+GLM-5.3+official+website",
+    "search": "Hetzner GLM-5.3 open source ai"
   },
   {
-    "name": "Clarifai: MM Poly 8B",
+    "name": "FrogBot: Gemini 4 Argon",
     "cat": "chat",
-    "freeVerdict": "Популярная модель MM Poly 8B от создателя Clarifai. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Gemini 4 Argon от создателя FrogBot. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Clarifai+MM Poly 8B+official+website",
-    "search": "Clarifai MM Poly 8B open source ai"
+    "url": "https://www.google.com/search?q=FrogBot+Gemini 4 Argon+official+website",
+    "search": "FrogBot Gemini 4 Argon open source ai"
   },
   {
-    "name": "Munito AI: DeepSeek V4 Flash 0731",
+    "name": "FrogBot: Gemini 3.6 Flash",
     "cat": "chat",
-    "freeVerdict": "Популярная модель DeepSeek V4 Flash 0731 от создателя Munito AI. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Gemini 3.6 Flash от создателя FrogBot. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Munito AI+DeepSeek V4 Flash 0731+official+website",
-    "search": "Munito AI DeepSeek V4 Flash 0731 open source ai"
+    "url": "https://www.google.com/search?q=FrogBot+Gemini 3.6 Flash+official+website",
+    "search": "FrogBot Gemini 3.6 Flash open source ai"
   },
   {
-    "name": "Munito AI: DeepSeek V4.1 Flash 1017",
+    "name": "Wally: DeepSeek V4.1 Flash 1017",
     "cat": "chat",
-    "freeVerdict": "Популярная модель DeepSeek V4.1 Flash 1017 от создателя Munito AI. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель DeepSeek V4.1 Flash 1017 от создателя Wally. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Munito AI+DeepSeek V4.1 Flash 1017+official+website",
-    "search": "Munito AI DeepSeek V4.1 Flash 1017 open source ai"
-  },
-  {
-    "name": "AI-ROUTER: GPT-5.5",
-    "cat": "chat",
-    "freeVerdict": "Популярная модель GPT-5.5 от создателя AI-ROUTER. Актуальные технические спецификации из открытого реестра.",
-    "card": false,
-    "watermark": false,
-    "reset": "Безлимит",
-    "hasFree": true,
-    "url": "https://www.google.com/search?q=AI-ROUTER+GPT-5.5+official+website",
-    "search": "AI-ROUTER GPT-5.5 open source ai"
-  },
-  {
-    "name": "AI-ROUTER: GPT-5.6 Terra",
-    "cat": "chat",
-    "freeVerdict": "Популярная модель GPT-5.6 Terra от создателя AI-ROUTER. Актуальные технические спецификации из открытого реестра.",
-    "card": false,
-    "watermark": false,
-    "reset": "Безлимит",
-    "hasFree": true,
-    "url": "https://www.google.com/search?q=AI-ROUTER+GPT-5.6 Terra+official+website",
-    "search": "AI-ROUTER GPT-5.6 Terra open source ai"
+    "url": "https://www.google.com/search?q=Wally+DeepSeek V4.1 Flash 1017+official+website",
+    "search": "Wally DeepSeek V4.1 Flash 1017 open source ai"
   },
   {
     "name": "Wally: DeepSeek V4.1 Flash Fast",
@@ -798,355 +776,377 @@
     "search": "Wally DeepSeek V4.1 Flash Fast open source ai"
   },
   {
-    "name": "Wally: GLM-5.3 Fast",
+    "name": "Token Harbor: Claude Opus 5.5 Fast",
     "cat": "chat",
-    "freeVerdict": "Популярная модель GLM-5.3 Fast от создателя Wally. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Claude Opus 5.5 Fast от создателя Token Harbor. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Wally+GLM-5.3 Fast+official+website",
-    "search": "Wally GLM-5.3 Fast open source ai"
+    "url": "https://www.google.com/search?q=Token Harbor+Claude Opus 5.5 Fast+official+website",
+    "search": "Token Harbor Claude Opus 5.5 Fast open source ai"
   },
   {
-    "name": "Logits: DeepSeek V4.1 Flash",
+    "name": "Token Harbor: Gemini 4 Argon",
     "cat": "chat",
-    "freeVerdict": "Популярная модель DeepSeek V4.1 Flash от создателя Logits. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Gemini 4 Argon от создателя Token Harbor. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Logits+DeepSeek V4.1 Flash+official+website",
-    "search": "Logits DeepSeek V4.1 Flash open source ai"
+    "url": "https://www.google.com/search?q=Token Harbor+Gemini 4 Argon+official+website",
+    "search": "Token Harbor Gemini 4 Argon open source ai"
   },
   {
-    "name": "Logits: Kimi K3.1 Pro",
+    "name": "ai&: Gemma 4 31B IT",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Kimi K3.1 Pro от создателя Logits. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Gemma 4 31B IT от создателя ai&. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Logits+Kimi K3.1 Pro+official+website",
-    "search": "Logits Kimi K3.1 Pro open source ai"
+    "url": "https://www.google.com/search?q=ai&+Gemma 4 31B IT+official+website",
+    "search": "ai& Gemma 4 31B IT open source ai"
   },
   {
-    "name": "watsonx.ai: GPT OSS 120B",
+    "name": "ai&: GLM-5.3-Flash",
     "cat": "chat",
-    "freeVerdict": "Популярная модель GPT OSS 120B от создателя watsonx.ai. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GLM-5.3-Flash от создателя ai&. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=watsonx.ai+GPT OSS 120B+official+website",
-    "search": "watsonx.ai GPT OSS 120B open source ai"
+    "url": "https://www.google.com/search?q=ai&+GLM-5.3-Flash+official+website",
+    "search": "ai& GLM-5.3-Flash open source ai"
   },
   {
-    "name": "watsonx.ai: Mistral Small 3.1 24B",
+    "name": "Venice AI: Qwen3 VL 235B",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Mistral Small 3.1 24B от создателя watsonx.ai. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Qwen3 VL 235B от создателя Venice AI. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=watsonx.ai+Mistral Small 3.1 24B+official+website",
-    "search": "watsonx.ai Mistral Small 3.1 24B open source ai"
+    "url": "https://www.google.com/search?q=Venice AI+Qwen3 VL 235B+official+website",
+    "search": "Venice AI Qwen3 VL 235B open source ai"
   },
   {
-    "name": "Doubleword: Qwen3.6 35B-A3B",
+    "name": "Venice AI: GPT-6 Sol",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Qwen3.6 35B-A3B от создателя Doubleword. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GPT-6 Sol от создателя Venice AI. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Doubleword+Qwen3.6 35B-A3B+official+website",
-    "search": "Doubleword Qwen3.6 35B-A3B open source ai"
+    "url": "https://www.google.com/search?q=Venice AI+GPT-6 Sol+official+website",
+    "search": "Venice AI GPT-6 Sol open source ai"
   },
   {
-    "name": "Doubleword: Qwen3 VL 235B A22B Instruct",
+    "name": "AI Stupid Level: Auto Value Tool Use",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Qwen3 VL 235B A22B Instruct от создателя Doubleword. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Auto Value Tool Use от создателя AI Stupid Level. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Doubleword+Qwen3 VL 235B A22B Instruct+official+website",
-    "search": "Doubleword Qwen3 VL 235B A22B Instruct open source ai"
+    "url": "https://www.google.com/search?q=AI Stupid Level+Auto Value Tool Use+official+website",
+    "search": "AI Stupid Level Auto Value Tool Use open source ai"
   },
   {
-    "name": "Infomaniak: BGE Multilingual Gemma2",
+    "name": "AI Stupid Level: Auto Fastest Quality",
     "cat": "chat",
-    "freeVerdict": "Популярная модель BGE Multilingual Gemma2 от создателя Infomaniak. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Auto Fastest Quality от создателя AI Stupid Level. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Infomaniak+BGE Multilingual Gemma2+official+website",
-    "search": "Infomaniak BGE Multilingual Gemma2 open source ai"
+    "url": "https://www.google.com/search?q=AI Stupid Level+Auto Fastest Quality+official+website",
+    "search": "AI Stupid Level Auto Fastest Quality open source ai"
   },
   {
-    "name": "Infomaniak: All-MiniLM-L12-v2",
+    "name": "Pareto Inference: GLM-5.3-Flash",
     "cat": "chat",
-    "freeVerdict": "Популярная модель All-MiniLM-L12-v2 от создателя Infomaniak. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GLM-5.3-Flash от создателя Pareto Inference. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Infomaniak+All-MiniLM-L12-v2+official+website",
-    "search": "Infomaniak All-MiniLM-L12-v2 open source ai"
+    "url": "https://www.google.com/search?q=Pareto Inference+GLM-5.3-Flash+official+website",
+    "search": "Pareto Inference GLM-5.3-Flash open source ai"
   },
   {
-    "name": "CoreWeave: Qwen3.6 35B A3B",
+    "name": "Pareto Inference: DeepSeek V4.1 Flash",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Qwen3.6 35B A3B от создателя CoreWeave. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель DeepSeek V4.1 Flash от создателя Pareto Inference. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=CoreWeave+Qwen3.6 35B A3B+official+website",
-    "search": "CoreWeave Qwen3.6 35B A3B open source ai"
+    "url": "https://www.google.com/search?q=Pareto Inference+DeepSeek V4.1 Flash+official+website",
+    "search": "Pareto Inference DeepSeek V4.1 Flash open source ai"
   },
   {
-    "name": "CoreWeave: Qwen3.8 27B",
+    "name": "Jiekou.AI: grok-4-1-fast-reasoning",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Qwen3.8 27B от создателя CoreWeave. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель grok-4-1-fast-reasoning от создателя Jiekou.AI. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=CoreWeave+Qwen3.8 27B+official+website",
-    "search": "CoreWeave Qwen3.8 27B open source ai"
+    "url": "https://www.google.com/search?q=Jiekou.AI+grok-4-1-fast-reasoning+official+website",
+    "search": "Jiekou.AI grok-4-1-fast-reasoning open source ai"
   },
   {
-    "name": "RuAPI: DeepSeek Flash",
+    "name": "Jiekou.AI: claude-sonnet-4-5-20250929",
     "cat": "chat",
-    "freeVerdict": "Популярная модель DeepSeek Flash от создателя RuAPI. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель claude-sonnet-4-5-20250929 от создателя Jiekou.AI. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=RuAPI+DeepSeek Flash+official+website",
-    "search": "RuAPI DeepSeek Flash open source ai"
+    "url": "https://www.google.com/search?q=Jiekou.AI+claude-sonnet-4-5-20250929+official+website",
+    "search": "Jiekou.AI claude-sonnet-4-5-20250929 open source ai"
   },
   {
-    "name": "RuAPI: DeepSeek V4 Pro",
+    "name": "Nvidia: bevformer",
     "cat": "chat",
-    "freeVerdict": "Популярная модель DeepSeek V4 Pro от создателя RuAPI. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель bevformer от создателя Nvidia. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=RuAPI+DeepSeek V4 Pro+official+website",
-    "search": "RuAPI DeepSeek V4 Pro open source ai"
+    "url": "https://www.google.com/search?q=Nvidia+bevformer+official+website",
+    "search": "Nvidia bevformer open source ai"
   },
   {
-    "name": "RunInfra: Qwen3.8 27B",
+    "name": "Nvidia: Nemotron 3.5 Super VL 120B A12B",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Qwen3.8 27B от создателя RunInfra. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Nemotron 3.5 Super VL 120B A12B от создателя Nvidia. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=RunInfra+Qwen3.8 27B+official+website",
-    "search": "RunInfra Qwen3.8 27B open source ai"
+    "url": "https://www.google.com/search?q=Nvidia+Nemotron 3.5 Super VL 120B A12B+official+website",
+    "search": "Nvidia Nemotron 3.5 Super VL 120B A12B open source ai"
   },
   {
-    "name": "RunInfra: Step 5 Preview",
+    "name": "OpenCode: Grok Build 0.1",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Step 5 Preview от создателя RunInfra. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Grok Build 0.1 от создателя OpenCode. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=RunInfra+Step 5 Preview+official+website",
-    "search": "RunInfra Step 5 Preview open source ai"
+    "url": "https://www.google.com/search?q=OpenCode+Grok Build 0.1+official+website",
+    "search": "OpenCode Grok Build 0.1 open source ai"
   },
   {
-    "name": "Inference Cooperative: Apertus 1.5 70B",
+    "name": "OpenCode: Gemini 4 Argon",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Apertus 1.5 70B от создателя Inference Cooperative. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Gemini 4 Argon от создателя OpenCode. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Inference Cooperative+Apertus 1.5 70B+official+website",
-    "search": "Inference Cooperative Apertus 1.5 70B open source ai"
+    "url": "https://www.google.com/search?q=OpenCode+Gemini 4 Argon+official+website",
+    "search": "OpenCode Gemini 4 Argon open source ai"
   },
   {
-    "name": "Inference Cooperative: Qwen3.5-122B",
+    "name": "SAP AI Core: Gemini Embedding 001",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Qwen3.5-122B от создателя Inference Cooperative. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Gemini Embedding 001 от создателя SAP AI Core. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Inference Cooperative+Qwen3.5-122B+official+website",
-    "search": "Inference Cooperative Qwen3.5-122B open source ai"
+    "url": "https://www.google.com/search?q=SAP AI Core+Gemini Embedding 001+official+website",
+    "search": "SAP AI Core Gemini Embedding 001 open source ai"
   },
   {
-    "name": "Huawei Cloud MAAS: GLM-5.1",
+    "name": "SAP AI Core: Gemini 3.5 Flash Lite",
     "cat": "chat",
-    "freeVerdict": "Популярная модель GLM-5.1 от создателя Huawei Cloud MAAS. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Gemini 3.5 Flash Lite от создателя SAP AI Core. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Huawei Cloud MAAS+GLM-5.1+official+website",
-    "search": "Huawei Cloud MAAS GLM-5.1 open source ai"
+    "url": "https://www.google.com/search?q=SAP AI Core+Gemini 3.5 Flash Lite+official+website",
+    "search": "SAP AI Core Gemini 3.5 Flash Lite open source ai"
   },
   {
-    "name": "Huawei Cloud MAAS: GLM-5.2",
+    "name": "Fortytwo: Nemotron 3.5 Super VL 120B A12B",
     "cat": "chat",
-    "freeVerdict": "Популярная модель GLM-5.2 от создателя Huawei Cloud MAAS. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Nemotron 3.5 Super VL 120B A12B от создателя Fortytwo. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Huawei Cloud MAAS+GLM-5.2+official+website",
-    "search": "Huawei Cloud MAAS GLM-5.2 open source ai"
+    "url": "https://www.google.com/search?q=Fortytwo+Nemotron 3.5 Super VL 120B A12B+official+website",
+    "search": "Fortytwo Nemotron 3.5 Super VL 120B A12B open source ai"
   },
   {
-    "name": "Powerspring: GPT OSS 20B",
+    "name": "Fortytwo: Qwen3.8 27B",
     "cat": "chat",
-    "freeVerdict": "Популярная модель GPT OSS 20B от создателя Powerspring. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Qwen3.8 27B от создателя Fortytwo. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Powerspring+GPT OSS 20B+official+website",
-    "search": "Powerspring GPT OSS 20B open source ai"
+    "url": "https://www.google.com/search?q=Fortytwo+Qwen3.8 27B+official+website",
+    "search": "Fortytwo Qwen3.8 27B open source ai"
   },
   {
-    "name": "Powerspring: Gemma 4 26B A4B IT",
+    "name": "InferAll: Nemotron 3.5 Super VL 120B A12B",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Gemma 4 26B A4B IT от создателя Powerspring. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Nemotron 3.5 Super VL 120B A12B от создателя InferAll. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Powerspring+Gemma 4 26B A4B IT+official+website",
-    "search": "Powerspring Gemma 4 26B A4B IT open source ai"
+    "url": "https://www.google.com/search?q=InferAll+Nemotron 3.5 Super VL 120B A12B+official+website",
+    "search": "InferAll Nemotron 3.5 Super VL 120B A12B open source ai"
   },
   {
-    "name": "OpenAI: GPT-5.6",
+    "name": "InferAll: Nemotron 3 Ultra 550B A55B",
     "cat": "chat",
-    "freeVerdict": "Популярная модель GPT-5.6 от создателя OpenAI. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Nemotron 3 Ultra 550B A55B от создателя InferAll. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=OpenAI+GPT-5.6+official+website",
-    "search": "OpenAI GPT-5.6 open source ai"
+    "url": "https://www.google.com/search?q=InferAll+Nemotron 3 Ultra 550B A55B+official+website",
+    "search": "InferAll Nemotron 3 Ultra 550B A55B open source ai"
   },
   {
-    "name": "OpenAI: GPT-6.1 Sol",
+    "name": "SAGG: DeepSeek V4 Flash 0731",
     "cat": "chat",
-    "freeVerdict": "Популярная модель GPT-6.1 Sol от создателя OpenAI. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель DeepSeek V4 Flash 0731 от создателя SAGG. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=OpenAI+GPT-6.1 Sol+official+website",
-    "search": "OpenAI GPT-6.1 Sol open source ai"
+    "url": "https://www.google.com/search?q=SAGG+DeepSeek V4 Flash 0731+official+website",
+    "search": "SAGG DeepSeek V4 Flash 0731 open source ai"
   },
   {
-    "name": "Moneo: Kimi K2.7 Code (Web)",
-    "cat": "code",
-    "freeVerdict": "Популярная модель Kimi K2.7 Code (Web) от создателя Moneo. Актуальные технические спецификации из открытого реестра.",
+    "name": "ToAPIs: GPT-5.6 Terra",
+    "cat": "chat",
+    "freeVerdict": "Популярная модель GPT-5.6 Terra от создателя ToAPIs. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Moneo+Kimi K2.7 Code (Web)+official+website",
-    "search": "Moneo Kimi K2.7 Code (Web) open source ai"
+    "url": "https://www.google.com/search?q=ToAPIs+GPT-5.6 Terra+official+website",
+    "search": "ToAPIs GPT-5.6 Terra open source ai"
   },
   {
-    "name": "Moneo: MiniMax M2.7 (Web)",
+    "name": "ToAPIs: GPT-5.6 Luna",
     "cat": "chat",
-    "freeVerdict": "Популярная модель MiniMax M2.7 (Web) от создателя Moneo. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GPT-5.6 Luna от создателя ToAPIs. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Moneo+MiniMax M2.7 (Web)+official+website",
-    "search": "Moneo MiniMax M2.7 (Web) open source ai"
+    "url": "https://www.google.com/search?q=ToAPIs+GPT-5.6 Luna+official+website",
+    "search": "ToAPIs GPT-5.6 Luna open source ai"
   },
   {
-    "name": "CheapestToken: GPT-6.1 Sol",
+    "name": "Groq: Llama 3.1 8B",
     "cat": "chat",
-    "freeVerdict": "Популярная модель GPT-6.1 Sol от создателя CheapestToken. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Llama 3.1 8B от создателя Groq. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=CheapestToken+GPT-6.1 Sol+official+website",
-    "search": "CheapestToken GPT-6.1 Sol open source ai"
+    "url": "https://www.google.com/search?q=Groq+Llama 3.1 8B+official+website",
+    "search": "Groq Llama 3.1 8B open source ai"
   },
   {
-    "name": "CheapestToken: Grok 4.6",
+    "name": "Groq: ALLaM-2-7b",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Grok 4.6 от создателя CheapestToken. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель ALLaM-2-7b от создателя Groq. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=CheapestToken+Grok 4.6+official+website",
-    "search": "CheapestToken Grok 4.6 open source ai"
+    "url": "https://www.google.com/search?q=Groq+ALLaM-2-7b+official+website",
+    "search": "Groq ALLaM-2-7b open source ai"
   },
   {
-    "name": "Auriko: Grok 4.3",
+    "name": "OCI Generative AI: Llama-3.3-70B-Instruct",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Grok 4.3 от создателя Auriko. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Llama-3.3-70B-Instruct от создателя OCI Generative AI. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Auriko+Grok 4.3+official+website",
-    "search": "Auriko Grok 4.3 open source ai"
+    "url": "https://www.google.com/search?q=OCI Generative AI+Llama-3.3-70B-Instruct+official+website",
+    "search": "OCI Generative AI Llama-3.3-70B-Instruct open source ai"
   },
   {
-    "name": "Auriko: MiniMax-M2.7",
+    "name": "OCI Generative AI: Grok 4.20 (Non-Reasoning)",
     "cat": "chat",
-    "freeVerdict": "Популярная модель MiniMax-M2.7 от создателя Auriko. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Grok 4.20 (Non-Reasoning) от создателя OCI Generative AI. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Auriko+MiniMax-M2.7+official+website",
-    "search": "Auriko MiniMax-M2.7 open source ai"
+    "url": "https://www.google.com/search?q=OCI Generative AI+Grok 4.20 (Non-Reasoning)+official+website",
+    "search": "OCI Generative AI Grok 4.20 (Non-Reasoning) open source ai"
   },
   {
-    "name": "Vancine: MiniMax-M3",
+    "name": "Jalapeno Cloud: Qwen3.5 122B-A10B",
     "cat": "chat",
-    "freeVerdict": "Популярная модель MiniMax-M3 от создателя Vancine. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Qwen3.5 122B-A10B от создателя Jalapeno Cloud. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Vancine+MiniMax-M3+official+website",
-    "search": "Vancine MiniMax-M3 open source ai"
+    "url": "https://www.google.com/search?q=Jalapeno Cloud+Qwen3.5 122B-A10B+official+website",
+    "search": "Jalapeno Cloud Qwen3.5 122B-A10B open source ai"
   },
   {
-    "name": "Vancine: Hy4 preview",
+    "name": "Jalapeno Cloud: MiniMax-M3",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Hy4 preview от создателя Vancine. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель MiniMax-M3 от создателя Jalapeno Cloud. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Vancine+Hy4 preview+official+website",
-    "search": "Vancine Hy4 preview open source ai"
+    "url": "https://www.google.com/search?q=Jalapeno Cloud+MiniMax-M3+official+website",
+    "search": "Jalapeno Cloud MiniMax-M3 open source ai"
   },
   {
-    "name": "Pareto Inference: MiMo-V2.6-Flash",
+    "name": "Bothub: Muse Spark 1.3 Contributor",
     "cat": "chat",
-    "freeVerdict": "Популярная модель MiMo-V2.6-Flash от создателя Pareto Inference. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Muse Spark 1.3 Contributor от создателя Bothub. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Pareto Inference+MiMo-V2.6-Flash+official+website",
-    "search": "Pareto Inference MiMo-V2.6-Flash open source ai"
+    "url": "https://www.google.com/search?q=Bothub+Muse Spark 1.3 Contributor+official+website",
+    "search": "Bothub Muse Spark 1.3 Contributor open source ai"
+  },
+  {
+    "name": "Bothub: DeepSeek V4 Flash 0731",
+    "cat": "chat",
+    "freeVerdict": "Популярная модель DeepSeek V4 Flash 0731 от создателя Bothub. Актуальные технические спецификации из открытого реестра.",
+    "card": false,
+    "watermark": false,
+    "reset": "Безлимит",
+    "hasFree": true,
+    "url": "https://www.google.com/search?q=Bothub+DeepSeek V4 Flash 0731+official+website",
+    "search": "Bothub DeepSeek V4 Flash 0731 open source ai"
+  },
+  {
+    "name": "klokintegration.se: Kloker",
+    "cat": "chat",
+    "freeVerdict": "Популярная модель Kloker от создателя klokintegration.se. Актуальные технические спецификации из открытого реестра.",
+    "card": false,
+    "watermark": false,
+    "reset": "Безлимит",
+    "hasFree": true,
+    "url": "https://www.google.com/search?q=klokintegration.se+Kloker+official+website",
+    "search": "klokintegration.se Kloker open source ai"
   }
 ]
