@@ -600,553 +600,553 @@
     "error_count": 0
   },
   {
-    "name": "Mistral: Mistral Large (latest)",
+    "name": "SayGM: Gemini 4 Neon",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Mistral Large (latest) от создателя Mistral. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Gemini 4 Neon от создателя SayGM. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Mistral+Mistral Large (latest)+official+website",
-    "search": "Mistral Mistral Large (latest) open source ai"
+    "url": "https://www.google.com/search?q=SayGM+Gemini 4 Neon+official+website",
+    "search": "SayGM Gemini 4 Neon open source ai"
   },
   {
-    "name": "Mistral: Voxtral Small (latest)",
+    "name": "SayGM: Gemini 3.1 Pro Preview",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Voxtral Small (latest) от создателя Mistral. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Gemini 3.1 Pro Preview от создателя SayGM. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Mistral+Voxtral Small (latest)+official+website",
-    "search": "Mistral Voxtral Small (latest) open source ai"
+    "url": "https://www.google.com/search?q=SayGM+Gemini 3.1 Pro Preview+official+website",
+    "search": "SayGM Gemini 3.1 Pro Preview open source ai"
   },
   {
-    "name": "GreenPT: GLM-5.1",
+    "name": "MiniMax Token Plan (minimax.io): MiniMax-M2",
     "cat": "chat",
-    "freeVerdict": "Популярная модель GLM-5.1 от создателя GreenPT. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель MiniMax-M2 от создателя MiniMax Token Plan (minimax.io). Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=GreenPT+GLM-5.1+official+website",
-    "search": "GreenPT GLM-5.1 open source ai"
+    "url": "https://www.google.com/search?q=MiniMax Token Plan (minimax.io)+MiniMax-M2+official+website",
+    "search": "MiniMax Token Plan (minimax.io) MiniMax-M2 open source ai"
   },
   {
-    "name": "GreenPT: Green R Raw",
+    "name": "MiniMax Token Plan (minimax.io): MiniMax-M2.7-highspeed",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Green R Raw от создателя GreenPT. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель MiniMax-M2.7-highspeed от создателя MiniMax Token Plan (minimax.io). Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=GreenPT+Green R Raw+official+website",
-    "search": "GreenPT Green R Raw open source ai"
+    "url": "https://www.google.com/search?q=MiniMax Token Plan (minimax.io)+MiniMax-M2.7-highspeed+official+website",
+    "search": "MiniMax Token Plan (minimax.io) MiniMax-M2.7-highspeed open source ai"
   },
   {
-    "name": "Hugging Face: Llama 3 8B Lunaris",
+    "name": "SteadyRouter: GPT-6.2 Sol",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Llama 3 8B Lunaris от создателя Hugging Face. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GPT-6.2 Sol от создателя SteadyRouter. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Hugging Face+Llama 3 8B Lunaris+official+website",
-    "search": "Hugging Face Llama 3 8B Lunaris open source ai"
+    "url": "https://www.google.com/search?q=SteadyRouter+GPT-6.2 Sol+official+website",
+    "search": "SteadyRouter GPT-6.2 Sol open source ai"
   },
   {
-    "name": "Hugging Face: DeepSeek R1T2 Chimera",
+    "name": "SteadyRouter: Claude Fable 5.2",
     "cat": "chat",
-    "freeVerdict": "Популярная модель DeepSeek R1T2 Chimera от создателя Hugging Face. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Claude Fable 5.2 от создателя SteadyRouter. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Hugging Face+DeepSeek R1T2 Chimera+official+website",
-    "search": "Hugging Face DeepSeek R1T2 Chimera open source ai"
+    "url": "https://www.google.com/search?q=SteadyRouter+Claude Fable 5.2+official+website",
+    "search": "SteadyRouter Claude Fable 5.2 open source ai"
   },
   {
-    "name": "Melious: DeepSeek V4.1 Flash 1017",
+    "name": "Adzuki AI: GLM-5.3",
     "cat": "chat",
-    "freeVerdict": "Популярная модель DeepSeek V4.1 Flash 1017 от создателя Melious. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GLM-5.3 от создателя Adzuki AI. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Melious+DeepSeek V4.1 Flash 1017+official+website",
-    "search": "Melious DeepSeek V4.1 Flash 1017 open source ai"
+    "url": "https://www.google.com/search?q=Adzuki AI+GLM-5.3+official+website",
+    "search": "Adzuki AI GLM-5.3 open source ai"
   },
   {
-    "name": "Melious: DeepSeek V4 Flash 0731",
+    "name": "Adzuki AI: Kimi K3.1 Pro",
     "cat": "chat",
-    "freeVerdict": "Популярная модель DeepSeek V4 Flash 0731 от создателя Melious. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Kimi K3.1 Pro от создателя Adzuki AI. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Melious+DeepSeek V4 Flash 0731+official+website",
-    "search": "Melious DeepSeek V4 Flash 0731 open source ai"
+    "url": "https://www.google.com/search?q=Adzuki AI+Kimi K3.1 Pro+official+website",
+    "search": "Adzuki AI Kimi K3.1 Pro open source ai"
   },
   {
-    "name": "Pendra: Qwen3.6 27B",
+    "name": "Jalapeno Cloud: GLM-5.1",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Qwen3.6 27B от создателя Pendra. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GLM-5.1 от создателя Jalapeno Cloud. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Pendra+Qwen3.6 27B+official+website",
-    "search": "Pendra Qwen3.6 27B open source ai"
+    "url": "https://www.google.com/search?q=Jalapeno Cloud+GLM-5.1+official+website",
+    "search": "Jalapeno Cloud GLM-5.1 open source ai"
   },
   {
-    "name": "Pendra: GLM-4.7-Flash",
+    "name": "Jalapeno Cloud: Qwen3.5 27B",
     "cat": "chat",
-    "freeVerdict": "Популярная модель GLM-4.7-Flash от создателя Pendra. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Qwen3.5 27B от создателя Jalapeno Cloud. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Pendra+GLM-4.7-Flash+official+website",
-    "search": "Pendra GLM-4.7-Flash open source ai"
+    "url": "https://www.google.com/search?q=Jalapeno Cloud+Qwen3.5 27B+official+website",
+    "search": "Jalapeno Cloud Qwen3.5 27B open source ai"
   },
   {
-    "name": "Fireworks AI: Qwen3.8 Max",
+    "name": "Zhipu AI Coding Plan: GLM-5.3",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Qwen3.8 Max от создателя Fireworks AI. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GLM-5.3 от создателя Zhipu AI Coding Plan. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Fireworks AI+Qwen3.8 Max+official+website",
-    "search": "Fireworks AI Qwen3.8 Max open source ai"
+    "url": "https://www.google.com/search?q=Zhipu AI Coding Plan+GLM-5.3+official+website",
+    "search": "Zhipu AI Coding Plan GLM-5.3 open source ai"
   },
   {
-    "name": "Fireworks AI: Nemotron 3.5 Lightning 30B A3B",
+    "name": "Zhipu AI Coding Plan: GLM-5.3-Flash",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Nemotron 3.5 Lightning 30B A3B от создателя Fireworks AI. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GLM-5.3-Flash от создателя Zhipu AI Coding Plan. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Fireworks AI+Nemotron 3.5 Lightning 30B A3B+official+website",
-    "search": "Fireworks AI Nemotron 3.5 Lightning 30B A3B open source ai"
+    "url": "https://www.google.com/search?q=Zhipu AI Coding Plan+GLM-5.3-Flash+official+website",
+    "search": "Zhipu AI Coding Plan GLM-5.3-Flash open source ai"
   },
   {
-    "name": "Concentrate: Gemini 4 Argon",
+    "name": "SiliconFlow (China): inclusionAI/Ling-flash-2.0",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Gemini 4 Argon от создателя Concentrate. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель inclusionAI/Ling-flash-2.0 от создателя SiliconFlow (China). Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Concentrate+Gemini 4 Argon+official+website",
-    "search": "Concentrate Gemini 4 Argon open source ai"
+    "url": "https://www.google.com/search?q=SiliconFlow (China)+inclusionAI/Ling-flash-2.0+official+website",
+    "search": "SiliconFlow (China) inclusionAI/Ling-flash-2.0 open source ai"
   },
   {
-    "name": "Concentrate: Claude Sonnet 4.6",
+    "name": "SiliconFlow (China): Pro/moonshotai/Kimi-K2.6",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Claude Sonnet 4.6 от создателя Concentrate. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Pro/moonshotai/Kimi-K2.6 от создателя SiliconFlow (China). Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Concentrate+Claude Sonnet 4.6+official+website",
-    "search": "Concentrate Claude Sonnet 4.6 open source ai"
+    "url": "https://www.google.com/search?q=SiliconFlow (China)+Pro/moonshotai/Kimi-K2.6+official+website",
+    "search": "SiliconFlow (China) Pro/moonshotai/Kimi-K2.6 open source ai"
   },
   {
-    "name": "Scaleway: DeepSeek V4.1 Flash 1017",
+    "name": "LowRouter: Mistral Large 3",
     "cat": "chat",
-    "freeVerdict": "Популярная модель DeepSeek V4.1 Flash 1017 от создателя Scaleway. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Mistral Large 3 от создателя LowRouter. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Scaleway+DeepSeek V4.1 Flash 1017+official+website",
-    "search": "Scaleway DeepSeek V4.1 Flash 1017 open source ai"
+    "url": "https://www.google.com/search?q=LowRouter+Mistral Large 3+official+website",
+    "search": "LowRouter Mistral Large 3 open source ai"
   },
   {
-    "name": "Scaleway: DeepSeek V4 Flash 0731",
+    "name": "LowRouter: Ministral 3 14B",
     "cat": "chat",
-    "freeVerdict": "Популярная модель DeepSeek V4 Flash 0731 от создателя Scaleway. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Ministral 3 14B от создателя LowRouter. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Scaleway+DeepSeek V4 Flash 0731+official+website",
-    "search": "Scaleway DeepSeek V4 Flash 0731 open source ai"
+    "url": "https://www.google.com/search?q=LowRouter+Ministral 3 14B+official+website",
+    "search": "LowRouter Ministral 3 14B open source ai"
   },
   {
-    "name": "FreeModel: Claude Sonnet 4.6",
+    "name": "Boundless: GPT-6 Sol",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Claude Sonnet 4.6 от создателя FreeModel. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GPT-6 Sol от создателя Boundless. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=FreeModel+Claude Sonnet 4.6+official+website",
-    "search": "FreeModel Claude Sonnet 4.6 open source ai"
+    "url": "https://www.google.com/search?q=Boundless+GPT-6 Sol+official+website",
+    "search": "Boundless GPT-6 Sol open source ai"
   },
   {
-    "name": "FreeModel: Claude Haiku 4.5",
+    "name": "Boundless: GLM-5.3",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Claude Haiku 4.5 от создателя FreeModel. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GLM-5.3 от создателя Boundless. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=FreeModel+Claude Haiku 4.5+official+website",
-    "search": "FreeModel Claude Haiku 4.5 open source ai"
+    "url": "https://www.google.com/search?q=Boundless+GLM-5.3+official+website",
+    "search": "Boundless GLM-5.3 open source ai"
   },
   {
-    "name": "Berget.AI: Gemma 4 31B Instruct",
+    "name": "EBCloud: GLM-5.1",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Gemma 4 31B Instruct от создателя Berget.AI. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GLM-5.1 от создателя EBCloud. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Berget.AI+Gemma 4 31B Instruct+official+website",
-    "search": "Berget.AI Gemma 4 31B Instruct open source ai"
+    "url": "https://www.google.com/search?q=EBCloud+GLM-5.1+official+website",
+    "search": "EBCloud GLM-5.1 open source ai"
   },
   {
-    "name": "Berget.AI: GLM-5.3-Flash",
+    "name": "EBCloud: Kimi K2.6",
     "cat": "chat",
-    "freeVerdict": "Популярная модель GLM-5.3-Flash от создателя Berget.AI. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Kimi K2.6 от создателя EBCloud. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Berget.AI+GLM-5.3-Flash+official+website",
-    "search": "Berget.AI GLM-5.3-Flash open source ai"
+    "url": "https://www.google.com/search?q=EBCloud+Kimi K2.6+official+website",
+    "search": "EBCloud Kimi K2.6 open source ai"
   },
   {
-    "name": "MiniMax (minimax.io): MiniMax-M2.5",
+    "name": "Keln: Ergo 1.0",
     "cat": "chat",
-    "freeVerdict": "Популярная модель MiniMax-M2.5 от создателя MiniMax (minimax.io). Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Ergo 1.0 от создателя Keln. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=MiniMax (minimax.io)+MiniMax-M2.5+official+website",
-    "search": "MiniMax (minimax.io) MiniMax-M2.5 open source ai"
+    "url": "https://www.google.com/search?q=Keln+Ergo 1.0+official+website",
+    "search": "Keln Ergo 1.0 open source ai"
   },
   {
-    "name": "MiniMax (minimax.io): MiniMax-M2.5-highspeed",
+    "name": "Keln: Kimi K3.1 Pro",
     "cat": "chat",
-    "freeVerdict": "Популярная модель MiniMax-M2.5-highspeed от создателя MiniMax (minimax.io). Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Kimi K3.1 Pro от создателя Keln. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=MiniMax (minimax.io)+MiniMax-M2.5-highspeed+official+website",
-    "search": "MiniMax (minimax.io) MiniMax-M2.5-highspeed open source ai"
+    "url": "https://www.google.com/search?q=Keln+Kimi K3.1 Pro+official+website",
+    "search": "Keln Kimi K3.1 Pro open source ai"
   },
   {
-    "name": "Oathbreaker AI: Oathbreaker GLM-5.3 Abliterated",
+    "name": "OpenRouter: Uncensored",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Oathbreaker GLM-5.3 Abliterated от создателя Oathbreaker AI. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Uncensored от создателя OpenRouter. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Oathbreaker AI+Oathbreaker GLM-5.3 Abliterated+official+website",
-    "search": "Oathbreaker AI Oathbreaker GLM-5.3 Abliterated open source ai"
+    "url": "https://www.google.com/search?q=OpenRouter+Uncensored+official+website",
+    "search": "OpenRouter Uncensored open source ai"
   },
   {
-    "name": "Oathbreaker AI: Oathbreaker GLM-5.3 Flash Abliterated",
+    "name": "OpenRouter: GPT Astra Latest",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Oathbreaker GLM-5.3 Flash Abliterated от создателя Oathbreaker AI. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GPT Astra Latest от создателя OpenRouter. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Oathbreaker AI+Oathbreaker GLM-5.3 Flash Abliterated+official+website",
-    "search": "Oathbreaker AI Oathbreaker GLM-5.3 Flash Abliterated open source ai"
+    "url": "https://www.google.com/search?q=OpenRouter+GPT Astra Latest+official+website",
+    "search": "OpenRouter GPT Astra Latest open source ai"
   },
   {
-    "name": "InferAll: Nemotron 3 Ultra 550B A55B",
+    "name": "Moneo: MiniMax M2.7 (Web)",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Nemotron 3 Ultra 550B A55B от создателя InferAll. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель MiniMax M2.7 (Web) от создателя Moneo. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=InferAll+Nemotron 3 Ultra 550B A55B+official+website",
-    "search": "InferAll Nemotron 3 Ultra 550B A55B open source ai"
+    "url": "https://www.google.com/search?q=Moneo+MiniMax M2.7 (Web)+official+website",
+    "search": "Moneo MiniMax M2.7 (Web) open source ai"
   },
   {
-    "name": "InferAll: Nemotron 3.5 Super VL 120B A12B",
+    "name": "Moneo: Qwen3 235B (Web)",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Nemotron 3.5 Super VL 120B A12B от создателя InferAll. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Qwen3 235B (Web) от создателя Moneo. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=InferAll+Nemotron 3.5 Super VL 120B A12B+official+website",
-    "search": "InferAll Nemotron 3.5 Super VL 120B A12B open source ai"
+    "url": "https://www.google.com/search?q=Moneo+Qwen3 235B (Web)+official+website",
+    "search": "Moneo Qwen3 235B (Web) open source ai"
   },
   {
-    "name": "Modelis: Claude Sonnet 4.6",
+    "name": "Hopper: DeepSeek V4.1 Flash 1017",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Claude Sonnet 4.6 от создателя Modelis. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель DeepSeek V4.1 Flash 1017 от создателя Hopper. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Modelis+Claude Sonnet 4.6+official+website",
-    "search": "Modelis Claude Sonnet 4.6 open source ai"
+    "url": "https://www.google.com/search?q=Hopper+DeepSeek V4.1 Flash 1017+official+website",
+    "search": "Hopper DeepSeek V4.1 Flash 1017 open source ai"
   },
   {
-    "name": "Modelis: DeepSeek V4 Flash",
+    "name": "Hopper: DeepSeek V4.1 Flash 1017 Abliterated",
     "cat": "chat",
-    "freeVerdict": "Популярная модель DeepSeek V4 Flash от создателя Modelis. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель DeepSeek V4.1 Flash 1017 Abliterated от создателя Hopper. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Modelis+DeepSeek V4 Flash+official+website",
-    "search": "Modelis DeepSeek V4 Flash open source ai"
+    "url": "https://www.google.com/search?q=Hopper+DeepSeek V4.1 Flash 1017 Abliterated+official+website",
+    "search": "Hopper DeepSeek V4.1 Flash 1017 Abliterated open source ai"
   },
   {
-    "name": "klokintegration.se: Kloker Integration Architect",
+    "name": "Concentrate: Gemini 4 Neon",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Kloker Integration Architect от создателя klokintegration.se. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Gemini 4 Neon от создателя Concentrate. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=klokintegration.se+Kloker Integration Architect+official+website",
-    "search": "klokintegration.se Kloker Integration Architect open source ai"
+    "url": "https://www.google.com/search?q=Concentrate+Gemini 4 Neon+official+website",
+    "search": "Concentrate Gemini 4 Neon open source ai"
   },
   {
-    "name": "klokintegration.se: Kloker",
+    "name": "Concentrate: Gemini 3.1 Pro Preview",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Kloker от создателя klokintegration.se. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Gemini 3.1 Pro Preview от создателя Concentrate. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=klokintegration.se+Kloker+official+website",
-    "search": "klokintegration.se Kloker open source ai"
+    "url": "https://www.google.com/search?q=Concentrate+Gemini 3.1 Pro Preview+official+website",
+    "search": "Concentrate Gemini 3.1 Pro Preview open source ai"
   },
   {
-    "name": "Outer Labs: Claude Sonnet 4.6",
+    "name": "Phala: DeepSeek V4.1 Flash 1017 Uncensored",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Claude Sonnet 4.6 от создателя Outer Labs. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель DeepSeek V4.1 Flash 1017 Uncensored от создателя Phala. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Outer Labs+Claude Sonnet 4.6+official+website",
-    "search": "Outer Labs Claude Sonnet 4.6 open source ai"
+    "url": "https://www.google.com/search?q=Phala+DeepSeek V4.1 Flash 1017 Uncensored+official+website",
+    "search": "Phala DeepSeek V4.1 Flash 1017 Uncensored open source ai"
   },
   {
-    "name": "Outer Labs: Claude Opus 5.5",
+    "name": "Phala: Kimi K3.1 Pro Uncensored",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Claude Opus 5.5 от создателя Outer Labs. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Kimi K3.1 Pro Uncensored от создателя Phala. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Outer Labs+Claude Opus 5.5+official+website",
-    "search": "Outer Labs Claude Opus 5.5 open source ai"
+    "url": "https://www.google.com/search?q=Phala+Kimi K3.1 Pro Uncensored+official+website",
+    "search": "Phala Kimi K3.1 Pro Uncensored open source ai"
   },
   {
-    "name": "GMI Cloud: GPT-5.5",
+    "name": "Sakana AI: Fugu Max v2",
     "cat": "chat",
-    "freeVerdict": "Популярная модель GPT-5.5 от создателя GMI Cloud. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Fugu Max v2 от создателя Sakana AI. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=GMI Cloud+GPT-5.5+official+website",
-    "search": "GMI Cloud GPT-5.5 open source ai"
+    "url": "https://www.google.com/search?q=Sakana AI+Fugu Max v2+official+website",
+    "search": "Sakana AI Fugu Max v2 open source ai"
   },
   {
-    "name": "GMI Cloud: DeepSeek V4 Flash",
+    "name": "Sakana AI: Fugu Ultra",
     "cat": "chat",
-    "freeVerdict": "Популярная модель DeepSeek V4 Flash от создателя GMI Cloud. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Fugu Ultra от создателя Sakana AI. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=GMI Cloud+DeepSeek V4 Flash+official+website",
-    "search": "GMI Cloud DeepSeek V4 Flash open source ai"
+    "url": "https://www.google.com/search?q=Sakana AI+Fugu Ultra+official+website",
+    "search": "Sakana AI Fugu Ultra open source ai"
   },
   {
-    "name": "SAGG: DeepSeek V4 Flash 0731",
+    "name": "ZenMux: Step 3.7 Flash",
     "cat": "chat",
-    "freeVerdict": "Популярная модель DeepSeek V4 Flash 0731 от создателя SAGG. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Step 3.7 Flash от создателя ZenMux. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=SAGG+DeepSeek V4 Flash 0731+official+website",
-    "search": "SAGG DeepSeek V4 Flash 0731 open source ai"
+    "url": "https://www.google.com/search?q=ZenMux+Step 3.7 Flash+official+website",
+    "search": "ZenMux Step 3.7 Flash open source ai"
   },
   {
-    "name": "Google: Gemini 4 Argon",
+    "name": "ZenMux: Step 3.5 Flash",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Gemini 4 Argon от создателя Google. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Step 3.5 Flash от создателя ZenMux. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Google+Gemini 4 Argon+official+website",
-    "search": "Google Gemini 4 Argon open source ai"
+    "url": "https://www.google.com/search?q=ZenMux+Step 3.5 Flash+official+website",
+    "search": "ZenMux Step 3.5 Flash open source ai"
   },
   {
-    "name": "Google: Nano Banana Pro",
+    "name": "CoreWeave: Granite 4.2 8B",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Nano Banana Pro от создателя Google. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Granite 4.2 8B от создателя CoreWeave. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Google+Nano Banana Pro+official+website",
-    "search": "Google Nano Banana Pro open source ai"
+    "url": "https://www.google.com/search?q=CoreWeave+Granite 4.2 8B+official+website",
+    "search": "CoreWeave Granite 4.2 8B open source ai"
   },
   {
-    "name": "Bumo Router: Claude Sonnet 4.6",
-    "cat": "chat",
-    "freeVerdict": "Популярная модель Claude Sonnet 4.6 от создателя Bumo Router. Актуальные технические спецификации из открытого реестра.",
+    "name": "CoreWeave: Kimi K2.7 Code",
+    "cat": "code",
+    "freeVerdict": "Популярная модель Kimi K2.7 Code от создателя CoreWeave. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Bumo Router+Claude Sonnet 4.6+official+website",
-    "search": "Bumo Router Claude Sonnet 4.6 open source ai"
+    "url": "https://www.google.com/search?q=CoreWeave+Kimi K2.7 Code+official+website",
+    "search": "CoreWeave Kimi K2.7 Code open source ai"
   },
   {
-    "name": "Bumo Router: Claude Opus 5.5",
+    "name": "Tencent Token Plan (International): Kimi K3.1 Pro",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Claude Opus 5.5 от создателя Bumo Router. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Kimi K3.1 Pro от создателя Tencent Token Plan (International). Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Bumo Router+Claude Opus 5.5+official+website",
-    "search": "Bumo Router Claude Opus 5.5 open source ai"
+    "url": "https://www.google.com/search?q=Tencent Token Plan (International)+Kimi K3.1 Pro+official+website",
+    "search": "Tencent Token Plan (International) Kimi K3.1 Pro open source ai"
   },
   {
-    "name": "Opper: Claude Sonnet 4.6",
+    "name": "Tencent Token Plan (International): GLM-5.2",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Claude Sonnet 4.6 от создателя Opper. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GLM-5.2 от создателя Tencent Token Plan (International). Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Opper+Claude Sonnet 4.6+official+website",
-    "search": "Opper Claude Sonnet 4.6 open source ai"
+    "url": "https://www.google.com/search?q=Tencent Token Plan (International)+GLM-5.2+official+website",
+    "search": "Tencent Token Plan (International) GLM-5.2 open source ai"
   },
   {
-    "name": "Opper: Claude Haiku 4.5 (latest)",
+    "name": "Powerspring: GPT OSS 120B",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Claude Haiku 4.5 (latest) от создателя Opper. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GPT OSS 120B от создателя Powerspring. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Opper+Claude Haiku 4.5 (latest)+official+website",
-    "search": "Opper Claude Haiku 4.5 (latest) open source ai"
+    "url": "https://www.google.com/search?q=Powerspring+GPT OSS 120B+official+website",
+    "search": "Powerspring GPT OSS 120B open source ai"
   },
   {
-    "name": "Zro: Dolly 2 Security",
+    "name": "Powerspring: Qwen4 35B-A3B",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Dolly 2 Security от создателя Zro. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Qwen4 35B-A3B от создателя Powerspring. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Zro+Dolly 2 Security+official+website",
-    "search": "Zro Dolly 2 Security open source ai"
+    "url": "https://www.google.com/search?q=Powerspring+Qwen4 35B-A3B+official+website",
+    "search": "Powerspring Qwen4 35B-A3B open source ai"
   },
   {
-    "name": "Zro: GLM-5.3",
+    "name": "Frequency: Gemma 4 26B A4B IT",
     "cat": "chat",
-    "freeVerdict": "Популярная модель GLM-5.3 от создателя Zro. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Gemma 4 26B A4B IT от создателя Frequency. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Zro+GLM-5.3+official+website",
-    "search": "Zro GLM-5.3 open source ai"
+    "url": "https://www.google.com/search?q=Frequency+Gemma 4 26B A4B IT+official+website",
+    "search": "Frequency Gemma 4 26B A4B IT open source ai"
   },
   {
-    "name": "Cortecs: Pixtral Large (25.02)",
+    "name": "KUAE Cloud Coding Plan: GLM-4.7",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Pixtral Large (25.02) от создателя Cortecs. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель GLM-4.7 от создателя KUAE Cloud Coding Plan. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Cortecs+Pixtral Large (25.02)+official+website",
-    "search": "Cortecs Pixtral Large (25.02) open source ai"
+    "url": "https://www.google.com/search?q=KUAE Cloud Coding Plan+GLM-4.7+official+website",
+    "search": "KUAE Cloud Coding Plan GLM-4.7 open source ai"
   },
   {
-    "name": "Cortecs: Gemini 4 Argon",
+    "name": "Tencent Coding Plan (China): Auto",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Gemini 4 Argon от создателя Cortecs. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Auto от создателя Tencent Coding Plan (China). Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Cortecs+Gemini 4 Argon+official+website",
-    "search": "Cortecs Gemini 4 Argon open source ai"
+    "url": "https://www.google.com/search?q=Tencent Coding Plan (China)+Auto+official+website",
+    "search": "Tencent Coding Plan (China) Auto open source ai"
   },
   {
-    "name": "ai&: Gemma 4 31B IT",
+    "name": "Infomaniak: All-MiniLM-L12-v2",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Gemma 4 31B IT от создателя ai&. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель All-MiniLM-L12-v2 от создателя Infomaniak. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=ai&+Gemma 4 31B IT+official+website",
-    "search": "ai& Gemma 4 31B IT open source ai"
+    "url": "https://www.google.com/search?q=Infomaniak+All-MiniLM-L12-v2+official+website",
+    "search": "Infomaniak All-MiniLM-L12-v2 open source ai"
   },
   {
-    "name": "ai&: Muse Spark Open",
+    "name": "Infomaniak: BGE Multilingual Gemma2",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Muse Spark Open от создателя ai&. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель BGE Multilingual Gemma2 от создателя Infomaniak. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=ai&+Muse Spark Open+official+website",
-    "search": "ai& Muse Spark Open open source ai"
+    "url": "https://www.google.com/search?q=Infomaniak+BGE Multilingual Gemma2+official+website",
+    "search": "Infomaniak BGE Multilingual Gemma2 open source ai"
   },
   {
-    "name": "TokenLab: Grok 4.20 (Non-Reasoning)",
+    "name": "Bee by HEOSSI: Bee Buzz 1.0",
     "cat": "chat",
-    "freeVerdict": "Популярная модель Grok 4.20 (Non-Reasoning) от создателя TokenLab. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Bee Buzz 1.0 от создателя Bee by HEOSSI. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=TokenLab+Grok 4.20 (Non-Reasoning)+official+website",
-    "search": "TokenLab Grok 4.20 (Non-Reasoning) open source ai"
+    "url": "https://www.google.com/search?q=Bee by HEOSSI+Bee Buzz 1.0+official+website",
+    "search": "Bee by HEOSSI Bee Buzz 1.0 open source ai"
   },
   {
-    "name": "Xiaomi: MiMo-V2.6-Pro",
+    "name": "Bee by HEOSSI: Bee Brood 1.0",
     "cat": "chat",
-    "freeVerdict": "Популярная модель MiMo-V2.6-Pro от создателя Xiaomi. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Bee Brood 1.0 от создателя Bee by HEOSSI. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Xiaomi+MiMo-V2.6-Pro+official+website",
-    "search": "Xiaomi MiMo-V2.6-Pro open source ai"
+    "url": "https://www.google.com/search?q=Bee by HEOSSI+Bee Brood 1.0+official+website",
+    "search": "Bee by HEOSSI Bee Brood 1.0 open source ai"
   },
   {
-    "name": "Xiaomi: MiMo-V2.6-Pro-UltraSpeed",
+    "name": "Mistral: Mistral Large 3",
     "cat": "chat",
-    "freeVerdict": "Популярная модель MiMo-V2.6-Pro-UltraSpeed от создателя Xiaomi. Актуальные технические спецификации из открытого реестра.",
+    "freeVerdict": "Популярная модель Mistral Large 3 от создателя Mistral. Актуальные технические спецификации из открытого реестра.",
     "card": false,
     "watermark": false,
     "reset": "Безлимит",
     "hasFree": true,
-    "url": "https://www.google.com/search?q=Xiaomi+MiMo-V2.6-Pro-UltraSpeed+official+website",
-    "search": "Xiaomi MiMo-V2.6-Pro-UltraSpeed open source ai"
+    "url": "https://www.google.com/search?q=Mistral+Mistral Large 3+official+website",
+    "search": "Mistral Mistral Large 3 open source ai"
   }
 ]
